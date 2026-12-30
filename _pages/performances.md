@@ -26,15 +26,14 @@ pagination:
 <div class="post">
 
 
-{% if performances_name.size > 0 or performances_description.size > 0 %}
+
 
   <div class="header-bar">
     <h1>{{ performances_name }}</h1>
     <h2>{{ performances_description }}</h2>
   </div>
-  {% endif %}
+ 
 
-{% if performances_display_tags and performances_display_tags.size > 0 or performances_display_categories and performances_display_categories.size > 0 %}
 
   <div class="tag-category-list">
     <ul class="p-0 m-0">
@@ -59,8 +58,6 @@ pagination:
       {% endfor %}
     </ul>
   </div>
-  {% endif %}
-
 {% assign featured_posts = site.performances | where: "featured", "true" %}
 {% if featured_posts.size > 0 %}
 <br>
