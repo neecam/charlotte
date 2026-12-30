@@ -27,8 +27,4 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-<<<<<<< HEAD
-Hi, I'm Charlotte! This is a small, casual corner of the web where I keep a few of my favorite drawings and design in the [gallery](/charlotte/blog/) section, and piano, vocal, dance clips in the [performances](/charlotte/performances/) section. Feel free to click around and get a feel for the things I love creating.
-=======
-Hi, I'm Charlotte! This is a small, casual corner of the web where I keep a few of my favorite drawings and design in the [gallery](/blog/) section, and piano, vocal, dance clips in the [performances](/projects/) section. Feel free to click around and get a feel for the things I love creating.
->>>>>>> parent of 50244c2 (url fix)
+Hi, I'm Charlotte! This is a small, casual corner of the web where I keep a few of my favorite drawings and design in the [gallery](/charlotte/blog/) section, and piano, vocal, dance clips in the [performances](/charlotte/performances/) section. Feel free to click around and get a feel for the things I love creating. 
