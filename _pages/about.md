@@ -27,4 +27,4 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi, I'm Charlotte! This is a small, casual corner of the web where I keep a few of my favorite drawings and design in the [gallery](/blog/) section, and piano, vocal, dance clips in the [performances](/projects/) section. Feel free to click around and get a feel for the things I love creating.
+Hi, I'm Charlotte! This is a small, casual corner of the web where I keep a few of my favorite drawings and design in the [gallery](../blog/) section, and piano, vocal, dance clips in the [performances](../projects/) section. Feel free to click around and get a feel for the things I love creating.
