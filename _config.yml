@@ -184,18 +184,6 @@ disqus_shortname: al-folio # put your disqus shortname
  #       published_date: 2024-05-14
  #   categories: [external-posts]
  #   tags: [google]
-
-
-# -----------------------------------------------------------------------------
-# Performances
-# -----------------------------------------------------------------------------
-
-performances_name: Performance Clip Collections # blog_name will be displayed in your blog page
-performances_description: A collections of performance video clips of Charlotte
-
-
-
-
 # -----------------------------------------------------------------------------
 # Newsletter
 # -----------------------------------------------------------------------------
@@ -364,9 +352,6 @@ jekyll-archives:
 
 display_tags: ["series", "digital art", "drawing", "photography", "fashion design", "other"] # these tags will be displayed on the front page of your blog
 display_categories: [] # these categories will be displayed on the front page of your blog
-
-performances_display_tags: ['piano', 'vocal', 'band','dance']
-performances_display_categories: []
 
 #display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
 

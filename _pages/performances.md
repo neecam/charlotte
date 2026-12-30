@@ -2,6 +2,12 @@
 layout: default
 permalink: /performances/
 title: performances
+
+performances_name: Performance Clip Collections
+performances_description: A collections of performance video clips of Charlotte
+performances_display_tags: ['piano', 'vocal', 'band','dance']
+performances_display_categories: []
+
 nav: true
 nav_order: 2
 pagination:
@@ -16,24 +22,23 @@ pagination:
     after: 3 # The number of links after the current page
 ---
 
+
 <div class="post">
 
-{% assign blog_name_size = site.performances_name | size %}
-{% assign blog_description_size = site.performances_description | size %}
 
-{% if blog_name_size > 0 or blog_description_size > 0 %}
+{% if performances_name.size > 0 or performances_description.size > 0 %}
 
   <div class="header-bar">
-    <h1>{{ site.performances_name }}</h1>
-    <h2>{{ site.performances_description }}</h2>
+    <h1>{{ performances_name }}</h1>
+    <h2>{{ performances_description }}</h2>
   </div>
   {% endif %}
 
-{% if site.performances_display_tags and site.performances_display_tags.size > 0 or site.performances_display_categories and site.performances_display_categories.size > 0 %}
+{% if performances_display_tags and performances_display_tags.size > 0 or performances_display_categories and performances_display_categories.size > 0 %}
 
   <div class="tag-category-list">
     <ul class="p-0 m-0">
-      {% for tag in site.performances_display_tags %}
+      {% for tag in performances_display_tags %}
         <li>
           <i class="fa-solid fa-hashtag fa-sm"></i> <a href="{{ tag | slugify | prepend: '/blog/tag/' | relative_url }}">{{ tag }}</a>
         </li>
@@ -41,10 +46,10 @@ pagination:
           <p>&bull;</p>
         {% endunless %}
       {% endfor %}
-      {% if site.performances_display_categories.size > 0 and site.performances_display_tags.size > 0 %}
+      {% if performances_display_categories.size > 0 and performances_display_tags.size > 0 %}
         <p>&bull;</p>
       {% endif %}
-      {% for category in site.performances_display_categories %}
+      {% for category in performances_display_categories %}
         <li>
           <i class="fa-solid fa-tag fa-sm"></i> <a href="{{ category | slugify | prepend: '/blog/category/' | relative_url }}">{{ category }}</a>
         </li>
