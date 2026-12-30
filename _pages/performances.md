@@ -18,14 +18,14 @@ pagination:
 
 <div class="post">
 
-{% assign blog_name_size = site.blog_name | size %}
-{% assign blog_description_size = site.blog_description | size %}
+{% assign blog_name_size = site.performances_name | size %}
+{% assign blog_description_size = site.performances_description | size %}
 
 {% if blog_name_size > 0 or blog_description_size > 0 %}
 
   <div class="header-bar">
-    <h1>{{ site.performance_name }}</h1>
-    <h2>{{ site.performance_description }}</h2>
+    <h1>{{ site.performances_name }}</h1>
+    <h2>{{ site.performances_description }}</h2>
   </div>
   {% endif %}
 

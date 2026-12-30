@@ -190,8 +190,8 @@ disqus_shortname: al-folio # put your disqus shortname
 # Performances
 # -----------------------------------------------------------------------------
 
-performance_name: Visual Art Collections # blog_name will be displayed in your blog page
-performance_description: A collections of visual art works of Charlotte
+performances_name: Performance Clip Collections # blog_name will be displayed in your blog page
+performances_description: A collections of performance video clips of Charlotte
 
 
 
