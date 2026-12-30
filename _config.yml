@@ -208,8 +208,7 @@ collections:
     output: false
   teachings:
     output: false
-  performances:
-     output: true
+ 
 
 
 # -----------------------------------------------------------------------------
