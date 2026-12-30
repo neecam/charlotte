@@ -206,9 +206,11 @@ collections:
       layout: post
     output: false
   projects:
-    output: true
+    output: false
   teachings:
     output: false
+  performances:
+     output: true
 
 # -----------------------------------------------------------------------------
 # Jekyll settings

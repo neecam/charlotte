@@ -3,7 +3,7 @@ layout: page
 title: performances
 permalink: /projects/
 description: A growing collection of performance videos of Charlotte.
-nav: true
+nav: false
 nav_order: 3
 display_categories: [work, fun]
 horizontal: false
