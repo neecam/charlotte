@@ -193,7 +193,7 @@ disqus_shortname: al-folio # put your disqus shortname
 performance_name: Visual Art Collections # blog_name will be displayed in your blog page
 performance_description: A collections of visual art works of Charlotte
 # permalink: /performances/:year/:title/
-lsi: false # produce an index for related posts
+
 
 
 # -----------------------------------------------------------------------------
